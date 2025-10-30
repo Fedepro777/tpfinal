@@ -1,0 +1,13 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+    background: #121217;
+background: linear-gradient(90deg, rgba(18, 18, 23, 1) 0%, rgba(58, 98, 189, 1) 50%, rgba(31, 31, 26, 1) 100%);
+}
+
+img {
+    background-color: red;
+}
+
+.footer {
+    background-color: black;
+}

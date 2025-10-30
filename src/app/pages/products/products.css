@@ -1,0 +1,24 @@
+#title {
+    text-align: center;
+    margin: 1rem;
+}
+
+.btn-action {
+    background-color: coral;
+    color: wheat;
+}
+.btn-action:hover {
+    background-color: crimson;
+}
+
+
+
+img {
+    height: 30rem;
+
+    object-fit: cover;
+}
+.container {
+    display: flex;
+    justify-content: center;
+}
