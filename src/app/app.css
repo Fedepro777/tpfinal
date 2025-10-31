@@ -1,0 +1,12 @@
+.py-5 {
+    background: #ccccde;
+background: linear-gradient(90deg, rgba(204, 204, 222, 1) 0%, rgba(58, 98, 189, 1) 50%, rgba(222, 220, 220, 1) 100%);
+}
+
+.nav-item {
+    color: black;
+}
+
+.container-fluid{
+    background-color: blueviolet;
+}
