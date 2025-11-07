@@ -28,6 +28,7 @@ propiedad privada: contenido restringido
         titulo: "Remera oversize",
         descripcion: "Foto de remera oversize",
         precio: 200,
+
         img: "https://acdn-us.mitiendanube.com/stores/002/974/973/products/041dcfad-bc54-406c-9ad7-aec3d018dc02-8a31c2054d78a89f3717613458430116-640-0.webp",
         alt: "Imagen de una remera oversize de color marron"
       },
@@ -55,5 +56,10 @@ propiedad privada: contenido restringido
         alt: "Imagen de una remera oversize de color marron"
       }
     ]
+  }
+  
+  indumentariaSeleccionada: any = null;
+  vermas(producto: any){
+    this.indumentariaSeleccionada = producto;
   }
 }

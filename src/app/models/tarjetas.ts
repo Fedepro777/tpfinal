@@ -12,8 +12,8 @@ id: number; // 1, 2, 3
 titulo: string; //string <- valores alfanumericos
 descripcion: string;
 precio: number; // number <- valores numericos
-img: string;
-alt: string;
+img?: string;
+alt?: string;
 
 }
 export interface Animal {
