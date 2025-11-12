@@ -16,17 +16,32 @@ Validators: pide o requiere que un valor exista o sea validaddo como necesario
   styleUrl: './new-product.css',
 })
 export class NewProduct {
-nuevoPorducto = new FormGroup({
-titulo: new FormControl("", Validators.required),
-descripcion: new FormControl("", Validators.required),
-precio: new FormControl(null, Validators.required), 
-img: new FormControl(""),
-alt: new FormControl("")
-});
+  formularioRopa = new FormGroup({
+    titulo: new FormControl("", Validators.required),
+    descripcion: new FormControl("", Validators.required),
+    precio: new FormControl(null, Validators.required),
+    img: new FormControl(""),
+    alt: new FormControl("")
+  });
 
-coleccionIndumentaria: Tarjetas[] = [];
+  coleccionIndumentaria: Tarjetas[] = [];
 
-private contadorId = 1;
+  private contadorId = 1;
 
-crearTarjeta(){}
+  crearTarjeta() {
+    if (this.formularioRopa.valid) {
+      const nuevaTarjeta: Tarjetas = {
+        /* ID: es el unico valor que lo asignamos previamente -> auto incrementable*/
+        id: this.contadorId++,
+        /* resto de ´rpíedades toman el valor de cada uno de cada dato definido dentro del formulario */
+        titulo: this.formularioRopa.value.titulo!,
+        descripcion: this.formularioRopa.value.descripcion!,
+        precio: this.formularioRopa.value.precio!,
+      }
+    }
+  }
+
+  /**
+   * @description
+   */
 }
